@@ -259,8 +259,8 @@ Expected output:
 
 Expected output:
 
-Created a random 32 character string
-Copied to clipboard
+- Created a random 32 character string
+- Copied to clipboard
 
 ---
 
