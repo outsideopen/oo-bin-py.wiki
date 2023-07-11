@@ -267,6 +267,9 @@ Expected output:
 ## Macme
 
 `oo macme bc:d0:74:0a:b5:e8`
+`oo macme bcd0740ab5e8`
+`oo macme bc-d0-74-0a-b5-e8`
+`oo macme bcd0.740a.b5e8`
 
 Expected output:
 
