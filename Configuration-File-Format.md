@@ -102,3 +102,12 @@ Similar to `rdp`, except with a default `port` of `5900`
 Because the tunnels configuration can be automatically updated from a remote server, it is sometimes desirable to keep your local configuration separated from the global configuration.
 
 You can amend `tunnels.toml` by creating `$XDG_CONFIG_HOME/oo_bin/tunnels_local.toml`
+
+### Customized `ssh_config` usage
+
+You can override the ssh_config file usage by editing `$XDG_CONFIG_HOME/oo_bin/config.toml`
+
+```toml
+[tunnels]
+ssh_config = ~/.ssh/config
+```
