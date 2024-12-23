@@ -109,5 +109,5 @@ You can override the ssh_config file usage by editing `$XDG_CONFIG_HOME/oo_bin/c
 
 ```toml
 [tunnels]
-ssh_config = ~/.ssh/config
+ssh_config = '~/.ssh/config'
 ```
